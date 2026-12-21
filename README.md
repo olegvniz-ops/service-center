@@ -34,7 +34,7 @@
 
 * **База данных:** Microsoft Access
 * **Бэкенд:** Python 3, Flask 
-* **Фронтенд:** HTML, CSS, Bootstrap 
+* **Фронтенд:** HTML
 
 ## Как открыть и запустить
 
